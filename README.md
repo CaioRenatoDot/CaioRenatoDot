@@ -25,6 +25,13 @@ Aplicação de voz com IA: front em Next.js 16 com React 19 e shadcn/ui, back em
 `Next.js` · `TypeScript` · `shadcn/ui` · `FastAPI` · `Supabase`
 
 
+### Rookie to Legend
+
+Jogo de futebol em pixel art com modo carreira, feito em Godot 4. A diferença para os jogos de carreira em que você só acompanha é que aqui você controla o seu jogador a partida inteira, com câmera top-down: partida 11×11 com companheiros e adversários na IA, passe assistido, chute com barra de força, carrinho e goleiros que mergulham. Na carreira você cria o jogador, escolhe o primeiro clube entre propostas, evolui atributos e disputa liga e copa num mundo com 19 países e 192 clubes. Os dados do mundo ficam em JSON, editáveis sem mexer no código, e a CI roda um smoke test headless a cada push. Em desenvolvimento (repositório privado por enquanto).
+
+`Godot 4` · `GDScript` · `GitHub Actions`
+
+
 ## Stack
 
 | Camada | O que uso |
